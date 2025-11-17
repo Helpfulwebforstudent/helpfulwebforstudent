@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Chatbot Phân Tích Bài Văn</title>
+  <link rel="stylesheet" href="../static/styles.css">
+</head>
+<body>
+  <div class="chat-container">
+    <h1>🤖 Chatbot Phân Tích Bài Văn</h1>
+    <div id="chat-box"></div>
+    <textarea id="user-input" placeholder="Nhập bài văn hoặc câu hỏi..."></textarea>
+    <button onclick="sendMessage()">Gửi</button>
+  </div>
+
+  <script>
+    async function sendMessage() {
+      const input = document.getElementById("user-input");
+      const chatBox = document.getElementById("chat-box");
+
+      const userText = input.value.trim();
+      if (!userText) return;
+
+      chatBox.innerHTML += `<div class='user'>🧑‍💻: ${userText}</div>`;
+      input.value = "";
+
+      const res = await fetch("/chat", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ message: userText })
+      });
+
+      const data = await res.json();
+      chatBox.innerHTML += `<div class='bot'>🤖: ${data.reply}</div>`;
+      chatBox.scrollTop = chatBox.scrollHeight;
+    }
+  </script>
+</body>
+</html>

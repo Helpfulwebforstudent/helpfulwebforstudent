@@ -1,0 +1,24 @@
+{
+    "admin": {
+        "password": "123",
+        "notes": [
+            "B\u00e0i t\u1eadp 1",
+            "B\u00e0i t\u1eadp 2"
+        ]
+    },
+    "minh": {
+        "password": "456",
+        "notes": [
+            "H\u1ecdc Python",
+            "H\u1ecdc C++"
+        ]
+    },
+    "Admin1": {
+        "password": "Kobonto989",
+        "notes": []
+    },
+    "Admin2": {
+        "password": "Kobonto989",
+        "notes": []
+    }
+}

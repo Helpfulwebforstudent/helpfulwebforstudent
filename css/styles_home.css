@@ -1,0 +1,81 @@
+/* Reset nhẹ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #89f7fe, #66a6ff);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#container {
+    background: white;
+    width: 420px;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    text-align: center;
+    animation: fadeIn 0.5s ease;
+}
+
+/* Animation mờ lên */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+h3 {
+    font-size: 18px;
+    margin: 20px 0 10px;
+    color: #444;
+}
+
+ul {
+    text-align: left;
+    margin: 10px 0 20px;
+    padding-left: 20px;
+}
+
+ul li {
+    margin-bottom: 6px;
+    font-size: 15px;
+    color: #555;
+}
+
+/* Fancy Buttons */
+#button {
+    display: flex;
+    justify-content: space-between;
+}
+
+.fancy-button {
+    background: linear-gradient(135deg, #6a5af9, #826bff);
+    border: none;
+    padding: 10px 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.25s;
+    font-size: 15px;
+}
+
+.fancy-button a {
+    text-decoration: none;
+    color: white;
+}
+
+.fancy-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+}
